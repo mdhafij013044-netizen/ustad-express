@@ -1,0 +1,9 @@
+{
+  "appId": "com.ustadexpress.game",
+  "appName": "Ustad Express",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0b1120"
+  }
+}
